@@ -1,0 +1,14 @@
+# === BACKEND ===
+venv/
+__pycache__/
+*.pyc
+.env
+
+# === FRONTEND ===
+frontend/node_modules/
+frontend/build/
+
+# === GLOBAL ===
+*.log
+.DS_Store
+.vscode/
